@@ -27,6 +27,10 @@
 ### 🛠️ Tech Stack & Software
 
 <div align="center">
+  <img src="./assets/rvg-tech-float.svg" width="100%" alt="Floating Tech & Creative Constellation" />
+</div>
+
+<div align="center">
   <img src="./assets/rvg-tech-marquee.svg" width="100%" alt="Animated Tech Stack & Software Matrix" />
 </div>
 
