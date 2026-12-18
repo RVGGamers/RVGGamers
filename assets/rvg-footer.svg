@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" fill="none">
+  <defs>
+    <linearGradient id="fGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="fText" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-500 0" to="500 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <path fill="url(#fGrad)">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+      values="M0,45 Q250,15 500,45 T1000,45 L1000,110 L0,110 Z;
+              M0,35 Q250,65 500,35 T1000,35 L1000,110 L0,110 Z;
+              M0,45 Q250,15 500,45 T1000,45 L1000,110 L0,110 Z"/>
+  </path>
+  <path fill="#0F172A" fill-opacity="0.45">
+    <animate attributeName="d" dur="4s" repeatCount="indefinite"
+      values="M0,60 Q250,85 500,55 T1000,60 L1000,110 L0,110 Z;
+              M0,55 Q250,30 500,65 T1000,55 L1000,110 L0,110 Z;
+              M0,60 Q250,85 500,55 T1000,60 L1000,110 L0,110 Z"/>
+  </path>
+
+  <text x="500" y="88" text-anchor="middle" fill="url(#fText)" font-family="Consolas, monospace" font-size="13" font-weight="bold" letter-spacing="3">
+    ⚡ RVG PRODUCTIONS TCUL  •  SRRS GROUPS  •  BUILT TO SHIP ⚡
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+</svg>

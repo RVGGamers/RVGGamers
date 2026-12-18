@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#17153B"/>
+    </linearGradient>
+    <linearGradient id="lineGlow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="94" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Circuit Bus Line -->
+  <line x1="80" y1="44" x2="820" y2="44" stroke="url(#lineGlow)" stroke-width="2" stroke-opacity="0.45"/>
+
+  <!-- Traveling Data Packets -->
+  <circle r="4" cy="44" fill="#38BDF8">
+    <animate attributeName="cx" values="80;820" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" cy="44" fill="#F472B6">
+    <animate attributeName="cx" values="820;80" dur="3.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Ecosystem Nodes -->
+  <g font-family="Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle">
+    <circle cx="90" cy="44" r="9" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="90" cy="44" r="4" fill="#38BDF8"><animate attributeName="r" values="3;6;3" dur="2s" repeatCount="indefinite"/></circle>
+    <text x="90" y="72" fill="#E2E8F0">RVG NEXUS</text>
+
+    <circle cx="235" cy="44" r="9" fill="#0F172A" stroke="#818CF8" stroke-width="2"/>
+    <circle cx="235" cy="44" r="4" fill="#818CF8"><animate attributeName="r" values="3;6;3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="235" y="72" fill="#E2E8F0">RVG STORE</text>
+
+    <circle cx="380" cy="44" r="9" fill="#0F172A" stroke="#34D399" stroke-width="2"/>
+    <circle cx="380" cy="44" r="4" fill="#34D399"><animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="380" y="72" fill="#E2E8F0">RVG ONE</text>
+
+    <circle cx="525" cy="44" r="9" fill="#0F172A" stroke="#F472B6" stroke-width="2"/>
+    <circle cx="525" cy="44" r="4" fill="#F472B6"><animate attributeName="r" values="3;6;3" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="525" y="72" fill="#E2E8F0">RVG GAMERS</text>
+
+    <circle cx="670" cy="44" r="9" fill="#0F172A" stroke="#FBBF24" stroke-width="2"/>
+    <circle cx="670" cy="44" r="4" fill="#FBBF24"><animate attributeName="r" values="3;6;3" dur="2.1s" repeatCount="indefinite"/></circle>
+    <text x="670" y="72" fill="#E2E8F0">RVG AMVS</text>
+
+    <circle cx="810" cy="44" r="9" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="810" cy="44" r="4" fill="#38BDF8"><animate attributeName="r" values="3;6;3" dur="1.9s" repeatCount="indefinite"/></circle>
+    <text x="810" y="72" fill="#E2E8F0">RVG SOUNDS</text>
+  </g>
+</svg>

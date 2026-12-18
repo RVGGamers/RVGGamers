@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=RAJUTHAN%20S.%20R.%20(RVG)&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=EEE%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Founder%20%40%20RVG%20Productions%20TCUL&descAlignY=58&descSize=16" width="100%" />
+  <img src="./assets/rvg-banner.svg" width="100%" alt="RVG Cyber Banner" />
 </div>
 
 <p align="center">
@@ -60,6 +60,10 @@
 <img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🚀 Featured Projects
+
+<div align="center">
+  <img src="./assets/rvg-showcase.svg" width="100%" alt="RVG Ecosystem Flow" />
+</div>
 
 #### 💻 Software, Commerce & Platforms
 | Project | Description | Stack | Link |
@@ -127,5 +131,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
+  <img src="./assets/rvg-footer.svg" width="100%" alt="RVG Animated Footer" />
 </div>
