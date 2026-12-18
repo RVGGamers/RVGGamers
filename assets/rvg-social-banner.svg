@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" fill="none">
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="sText" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-450 0" to="450 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="70" rx="12" fill="url(#sBg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Left Pulsing Radar Rings -->
+  <g transform="translate(46, 36)">
+    <circle r="6" fill="#38BDF8"/>
+    <circle r="6" stroke="#38BDF8" stroke-width="2" fill="none">
+      <animate attributeName="r" values="6;22" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" stroke="#A78BFA" stroke-width="2" fill="none">
+      <animate attributeName="r" values="6;22" dur="2s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Right Pulsing Radar Rings -->
+  <g transform="translate(854, 36)">
+    <circle r="6" fill="#EC4899"/>
+    <circle r="6" stroke="#EC4899" stroke-width="2" fill="none">
+      <animate attributeName="r" values="6;22" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" stroke="#38BDF8" stroke-width="2" fill="none">
+      <animate attributeName="r" values="6;22" dur="2s" begin="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="450" y="42" text-anchor="middle" fill="url(#sText)" font-family="Consolas, monospace" font-size="16" font-weight="bold" letter-spacing="3">
+    CONNECT ACROSS THE RVG UNIVERSE
+  </text>
+</svg>

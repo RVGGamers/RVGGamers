@@ -26,6 +26,13 @@
 
 ### 🛠️ Tech Stack & Software
 
+<div align="center">
+  <img src="./assets/rvg-tech-marquee.svg" width="100%" alt="Animated Tech Stack & Software Matrix" />
+</div>
+
+<details>
+<summary>📋 View Static Badge Grid (Languages, Dev Tools & Creative Software)</summary>
+
 #### 💻 Languages, Frameworks & Databases
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,tailwind,nodejs,supabase,sqlite,mongodb,git,netlify" />
@@ -56,6 +63,8 @@
   <img src="https://img.shields.io/badge/FL%20Studio%20Mobile-FF7800?style=for-the-badge&logo=music&logoColor=white" />
   <img src="https://img.shields.io/badge/BandLab-F2385A?style=for-the-badge&logo=bandlab&logoColor=white" />
 </p>
+
+</details>
 
 <img src="./assets/neon-divider.svg" width="100%" />
 
@@ -94,6 +103,10 @@
 <img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🌐 RVG Ecosystem & Social Media Hub
+
+<div align="center">
+  <img src="./assets/rvg-social-banner.svg" width="100%" alt="RVG Universe Broadcast Banner" />
+</div>
 
 | Brand | Links |
 | :--- | :--- |
