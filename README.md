@@ -1,9 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=RAJUTHAN%20S.%20R.%20(RVG)&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=EEE%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Founder%20%40%20RVG%20Productions%20TCUL&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=RAJUTHAN%20S.%20R.%20(RVG)&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=EEE%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Founder%20%40%20RVG%20Productions%20TCUL&descAlignY=58&descSize=16" width="100%" />
 </div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+the+RVG+Ecosystem+%E2%9A%A1;B.E.+Electrical+%26+Electronics+Engineering;Web%2C+Desktop+(Tauri)%2C+Streaming+%26+AI+Creator;Video+Editor%2C+3D+Artist+%26+Game+Developer" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RVGGamers&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -93,8 +97,31 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats & Activity
 <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RVGGamers&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RVGGamers&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=RVGGamers&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RVGGamers&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Activity Graph" />
+</div>
+
+---
+
+### 🐍 Contribution Snake
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RVGGamers/RVGGamers/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RVGGamers/RVGGamers/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/RVGGamers/RVGGamers/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=100&section=footer" width="100%" />
 </div>
