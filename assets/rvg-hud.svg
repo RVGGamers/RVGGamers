@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="360" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-360 0" to="360 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background & Animated Border -->
+  <rect x="2" y="2" width="356" height="206" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Subtle Grid -->
+  <path d="M20 45 H340 M20 175 H340" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Animated Scanline -->
+  <rect x="4" y="0" width="352" height="36" fill="url(#scanGrad)">
+    <animate attributeName="y" values="-36;210;-36" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Header & Pulsing Status Dot -->
+  <circle cx="24" cy="24" r="5" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="5;6.5;5" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="38" y="28" fill="#E2E8F0" font-family="Consolas, monospace" font-size="12" font-weight="bold">RVG_SYSTEM // ONLINE</text>
+  <text x="275" y="28" fill="#38BDF8" font-family="Consolas, monospace" font-size="11">v2.6.0</text>
+
+  <!-- Terminal Lines -->
+  <text x="22" y="70" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">&gt; role: <tspan fill="#38BDF8">EEE + AI-Driven Dev</tspan></text>
+  <text x="22" y="94" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">&gt; org:  <tspan fill="#A78BFA">RVG Productions TCUL</tspan></text>
+  <text x="22" y="118" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">&gt; apps: <tspan fill="#F472B6">Nexus | Store | One</tspan></text>
+  <text x="22" y="142" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">&gt; mode: <tspan fill="#34D399">SHIPPING_FAST</tspan>
+    <tspan fill="#38BDF8">_</tspan>
+  </text>
+
+  <!-- Animated Audio/Activity Equalizer Bars -->
+  <g transform="translate(275, 65)">
+    <rect x="0" y="20" width="6" height="40" rx="3" fill="#38BDF8">
+      <animate attributeName="height" values="15;55;20;45;15" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="45;5;40;15;45" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="12" y="10" width="6" height="50" rx="3" fill="#818CF8">
+      <animate attributeName="height" values="45;15;55;25;45" dur="1.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="15;45;5;35;15" dur="1.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="24" y="25" width="6" height="35" rx="3" fill="#EC4899">
+      <animate attributeName="height" values="25;50;15;40;25" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="35;10;45;20;35" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="36" y="15" width="6" height="45" rx="3" fill="#22C55E">
+      <animate attributeName="height" values="50;20;45;15;50" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="10;40;15;45;10" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="48" y="30" width="6" height="30" rx="3" fill="#38BDF8">
+      <animate attributeName="height" values="20;48;18;52;20" dur="1.3s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="40;12;42;8;40" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Footer -->
+  <text x="22" y="194" fill="#64748B" font-family="Consolas, monospace" font-size="11">SRRS GROUPS • TIRUVANNAMALAI, IN</text>
+</svg>

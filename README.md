@@ -10,15 +10,19 @@
   <img src="https://komarev.com/ghpvc/?username=RVGGamers&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile Views" />
 </p>
 
----
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### ⚡ About Me
+<img align="right" width="330" src="./assets/rvg-hud.svg" alt="RVG System HUD" />
+
 - 🎓 **B.E. Electrical & Electronics Engineering** (SKP Engineering College, Tiruvannamalai)
 - 🚀 Founder of **RVG Productions TCUL / SRRS Groups** — building web platforms, streaming apps, desktop tools, e-commerce, and digital media
 - ⚡ **AI-Augmented Builder** — rapidly architecting and shipping apps & websites through AI-driven workflows
 - 🛠️ Focused on **zero-budget, scalable architectures** with futuristic, premium UI/UX
 
----
+<br clear="right"/>
+
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🛠️ Tech Stack & Software
 
@@ -53,7 +57,7 @@
   <img src="https://img.shields.io/badge/BandLab-F2385A?style=for-the-badge&logo=bandlab&logoColor=white" />
 </p>
 
----
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🚀 Featured Projects
 
@@ -83,7 +87,7 @@
 
 </details>
 
----
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🌐 RVG Ecosystem & Social Media Hub
 
@@ -95,7 +99,7 @@
 | **RVG Sounds** | [![Website](https://img.shields.io/badge/Website-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://rvgsounds.netlify.app/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@RVG_Sounds) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rvg_sounds/) |
 | **RVG Store** | [![Website](https://img.shields.io/badge/Website-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://rvgstore.netlify.app/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@RVGStore) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rvgstore.in) [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61576496489912&rdid=tislnlipoZhdlHLR&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19Y2B2vFbN%2F#) |
 
----
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### 📊 GitHub Stats & Activity
 <div align="center">
@@ -111,7 +115,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=RVGGamers&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" width="100%" alt="Activity Graph" />
 </div>
 
----
+<img src="./assets/neon-divider.svg" width="100%" />
 
 ### 🐍 Contribution Snake
 <div align="center">
