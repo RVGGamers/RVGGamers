@@ -3,6 +3,10 @@
 </div>
 
 <p align="center">
+  <img src="./assets/rvg-pfp.gif" width="140" alt="RVG Gamers Animated Avatar" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+the+RVG+Ecosystem+%E2%9A%A1;B.E.+Electrical+%26+Electronics+Engineering;Web%2C+Desktop+(Tauri)%2C+Streaming+%26+AI+Creator;Video+Editor%2C+3D+Artist+%26+Game+Developer" alt="Typing SVG" />
 </p>
 
